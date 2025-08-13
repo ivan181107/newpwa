@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Responsivo com Drawer Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Meu Site</div>
+        <button id="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <aside id="drawer-menu" class="drawer-menu">
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <!-- Seção Início -->
+        <section id="inicio">
+            <h1>Bem-vindo!</h1>
+            <p>Este é um site responsivo com um drawer menu.</p>
+        </section>
+
+        <!-- Seção Serviços -->
+        <section id="servicos">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-container">
+                <div class="servico-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Criação de sites modernos, responsivos e otimizados para todos os dispositivos.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Apps Mobile</h3>
+                    <p>Aplicativos rápidos, intuitivos e compatíveis com Android e iOS.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Design Gráfico</h3>
+                    <p>Identidade visual, banners e artes personalizadas para sua marca.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./service-worker.js')
+            .then(reg => console.log('Service Worker registrado com sucesso!', reg))
+            .catch(err => console.log('Erro ao registrar Service Worker:', err));
+        });
+      }
+    </script>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

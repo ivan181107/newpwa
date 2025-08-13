@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Meu Site</div>
+        <button id="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <aside id="drawer-menu" class="drawer-menu">
+        <nav>
+            <ul>
+              <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <section id="sobre">
+            <h1>Sobre Nós</h1>
+            <p>Somos uma equipe apaixonada por tecnologia e inovação, comprometida em entregar soluções digitais de alta qualidade para nossos clientes.</p>
+            
+            <div class="sobre-container">
+                <div class="sobre-texto">
+                    <h2>Nossa História</h2>
+                    <p>Desde o início, nosso objetivo tem sido ajudar empresas e pessoas a se conectarem ao mundo digital. Criamos projetos personalizados, atendendo cada necessidade com dedicação e profissionalismo.</p>
+                    
+                    <h2>Missão</h2>
+                    <p>Oferecer soluções criativas e eficientes que potencializem o sucesso dos nossos clientes.</p>
+
+                    <h2>Visão</h2>
+                    <p>Ser referência no desenvolvimento de projetos digitais, unindo design, funcionalidade e inovação.</p>
+
+                    <h2>Valores</h2>
+                    <ul>
+                        <li>Compromisso</li>
+                        <li>Transparência</li>
+                        <li>Qualidade</li>
+                        <li>Inovação</li>
+                    </ul>
+                </div>
+
+                <div class="sobre-imagem">
+                    <img src="img1.png" alt="Equipe trabalhando">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./service-worker.js')
+        .then(reg => console.log('Service Worker registrado com sucesso!', reg))
+        .catch(err => console.log('Erro ao registrar Service Worker:', err));
+    });
+  }
+</script>
+</body>
+</html>
